@@ -36,7 +36,7 @@
 
 ---
 
-## Executive Summary & Quick Commands {#executive-summary}
+## Executive Summary & Quick Commands
 
 > **XML Sitemap Generator by ENDURE** (`xml-sitemap-generator`, `v1.1`) is an asynchronous Arch Linux & Linux TUI web crawler that discovers internal URLs, eliminates `404` and `>= 400` HTTP errors, normalizes paths, and generates clean XML sitemaps or auto-sharded `<sitemapindex>` architectures without external SaaS limits.
 
@@ -49,7 +49,7 @@ Generating an XML sitemap shouldn't require paying for a monthly SaaS crawler, h
 - Automatically outputs `<host>-sitemap.xml` for `<= 5,000` valid URLs, or shards into `<host>-sitemap-1.xml`, `<host>-sitemap-2.xml`, … plus a master `<host>-sitemap.xml` (`<sitemapindex>`) when valid URLs exceed `5,000`.
 - Validates runtime dependencies on startup and offers one-key Arch Linux installation via `sudo pacman` or `yay`.
 
-### Quick Commands {#quick-commands}
+### Quick Commands
 
 > Copy-paste commands to install official Arch Linux dependencies, clone the repository, and generate your first sitemap.
 
@@ -78,7 +78,7 @@ command -v xml-sitemap-generator
 
 ---
 
-## Table of Contents {#table-of-contents}
+## Table of Contents
 
 > Navigation map across architecture, crawling & normalization rules, auto-sharding mechanics, TUI usage, roadmap toward a complete sitemap suite, troubleshooting, FAQ, and ENDURE ecosystem links.
 
@@ -109,7 +109,7 @@ command -v xml-sitemap-generator
 
 ---
 
-## Why XML Sitemap Generator by ENDURE Exists — The Problem It Solves {#why-it-exists}
+## Why XML Sitemap Generator by ENDURE Exists — The Problem It Solves
 
 > Most free sitemap generators cap crawls at 500 pages, run on remote third-party servers, or dump broken links and raw assets into your XML. This tool runs locally on Linux with zero URL paywalls.
 
@@ -128,7 +128,7 @@ Technical SEO and site architecture depend on clean crawl signals. Submitting a 
 
 ---
 
-## How It Works — Architecture & Async Crawl Pipeline {#architecture}
+## How It Works — Architecture & Async Crawl Pipeline
 
 > The crawler runs in six deterministic stages — dependency verification, TUI configuration, async worker pool, HTML link extraction, canonical normalization, and XML serialization.
 
@@ -170,7 +170,7 @@ Technical SEO and site architecture depend on clean crawl signals. Submitting a 
 
 ---
 
-## URL Normalization, Filtering & HTTP Validation {#url-normalization}
+## URL Normalization, Filtering & HTTP Validation
 
 > Every candidate `href` passes through strict scheme, host, extension, and HTTP status checks before entering the final `<urlset>`.
 
@@ -188,7 +188,7 @@ Technical SEO and site architecture depend on clean crawl signals. Submitting a 
 
 ---
 
-## Automatic Sitemap Sharding (`> 5,000` URLs) & Output Schema {#sharding-mechanics}
+## Automatic Sitemap Sharding (`> 5,000` URLs) & Output Schema
 
 > Output files follow a predictable `<host>-sitemap.xml` naming convention and automatically shard into 5,000-URL chunks with a master `<sitemapindex>` for larger sites.
 
@@ -238,7 +238,7 @@ Sample `<sitemapindex>` output:
 
 ---
 
-## Roadmap: Evolution into a Complete Sitemap & Indexation Suite {#roadmap}
+## Roadmap: Evolution into a Complete Sitemap & Indexation Suite
 
 > `v1.1` establishes the core async crawler, error filter, and auto-sharding engine. The roadmap below defines how **XML Sitemap Generator by ENDURE** expands strictly within its domain—becoming a complete, surgical, self-hosted sitemap engineering suite without feature bloat.
 
@@ -271,7 +271,7 @@ Sample `<sitemapindex>` output:
 
 ---
 
-## Dependencies & Compatibility {#dependencies}
+## Dependencies & Compatibility
 
 > Requires Python 3.10+ and three standard libraries (`rich`, `httpx`, `beautifulsoup4`), all officially packaged in Arch Linux.
 
@@ -281,7 +281,7 @@ Sample `<sitemapindex>` output:
 | `httpx` | `python-httpx` | Asynchronous HTTP/1.1 & HTTP/2 client with redirect and timeout control |
 | `beautifulsoup4` | `python-beautifulsoup4` | Fast HTML `<a href>` link extraction |
 
-### Tested Distributions {#tested-distros}
+### Tested Distributions
 
 | Distribution | Status | Notes |
 | :--- | :--- | :--- |
@@ -292,11 +292,11 @@ Sample `<sitemapindex>` output:
 
 ---
 
-## Installation & Setup {#installation}
+## Installation & Setup
 
 > Clone, make executable, and run. If dependencies are missing on Arch Linux, the built-in bootstrapper offers to install them via `sudo pacman` or `yay`.
 
-### 1. Clone the Repository {#clone-repo}
+### 1. Clone the Repository
 
 ~~~bash
 git clone https://github.com/iendure/xml-sitemap-generator.git ~/dev/xml-sitemap-generator
@@ -304,7 +304,7 @@ cd ~/dev/xml-sitemap-generator
 chmod +x xml-sitemap-generator.py
 ~~~
 
-### 2. Install Dependencies (Optional Manual Step) {#install-deps}
+### 2. Install Dependencies (Optional Manual Step)
 
 ~~~bash
 # Arch Linux family
@@ -317,7 +317,7 @@ sudo apt update && sudo apt install -y python3-rich python3-httpx python3-bs4
 sudo dnf install -y python3-rich python3-httpx python3-beautifulsoup4
 ~~~
 
-### 3. Run or Link to `$PATH` {#install-path}
+### 3. Run or Link to `$PATH`
 
 ~~~bash
 # Direct execution
@@ -330,7 +330,7 @@ ln -sf ~/dev/xml-sitemap-generator/xml-sitemap-generator.py ~/.local/bin/xml-sit
 
 ---
 
-## Interactive TUI Walkthrough & Controls {#tui-walkthrough}
+## Interactive TUI Walkthrough & Controls
 
 > Three prompts configure the entire crawl, followed by a live dashboard and final file summary table.
 
@@ -342,7 +342,7 @@ ln -sf ~/dev/xml-sitemap-generator/xml-sitemap-generator.py ~/.local/bin/xml-sit
 
 ---
 
-## Real-World Use Cases {#use-cases}
+## Real-World Use Cases
 
 > Practical workflows for webmasters, technical SEOs, and multi-domain operators.
 
@@ -360,7 +360,7 @@ Crawl a staging or newly migrated site to confirm every internal link resolves w
 
 ---
 
-## Troubleshooting & Operational Diagnostics {#troubleshooting}
+## Troubleshooting & Operational Diagnostics
 
 > Common issues and quick resolutions.
 
@@ -374,7 +374,7 @@ Crawl a staging or newly migrated site to confirm every internal link resolves w
 
 ---
 
-## Frequently Asked Questions (FAQ) {#faq}
+## Frequently Asked Questions (FAQ)
 
 > Answers to common questions about **XML Sitemap Generator by ENDURE**.
 
@@ -395,7 +395,7 @@ Yes. Press `Ctrl+C` once; the crawler catches the interruption cleanly and write
 
 ---
 
-## Comparison with Other Sitemap Generators {#comparison}
+## Comparison with Other Sitemap Generators
 
 | Feature | XML Sitemap Generator by ENDURE | `sitemap-generator-cli` (Node) | Screaming Frog (Free) | Online Generators |
 | :--- | :---: | :---: | :---: | :---: |
@@ -409,7 +409,7 @@ Yes. Press `Ctrl+C` once; the crawler catches the interruption cleanly and write
 
 ---
 
-## SEO, GEO & ENDURE Ecosystem Links {#seo-geo-ecosystem}
+## SEO, GEO & ENDURE Ecosystem Links
 
 > Clear entity attribution, canonical links, and discoverable documentation connect **XML Sitemap Generator by ENDURE** with the broader ENDURE knowledge garden and software lab.
 
@@ -558,3 +558,5 @@ self-hosted · open-source · zero-saas · mit-license · endure · built-to-las
 ```
 
 </details>
+
+
