@@ -1,8 +1,10 @@
 <div align="center">
 
-<a href="https://endure.digital" title="ENDURE — Built to last">
-  <img src="https://raw.githubusercontent.com/iendure/iendure/refs/heads/main/logo.svg" alt="ENDURE — Built to last" title="ENDURE — Built to last" width="320" />
-</a>
+<p align="center">
+  <a href="https://endure.digital" title="XML Sitemap Generator by ENDURE — Async Arch Linux TUI Sitemap Crawler">
+    <img src="https://raw.githubusercontent.com/iendure/xml-sitemap-generator/refs/heads/main/og-image.jpg" alt="XML Sitemap Generator by ENDURE — Async Arch Linux TUI Sitemap Crawler" width="100%" />
+  </a>
+</p>
 
 ## XML Sitemap Generator by ENDURE (`xml-sitemap-generator`) v1.1
 
@@ -11,6 +13,8 @@
 > **Crawl any domain asynchronously from your terminal, strip out `404`s and HTTP errors, normalize paths, and generate standards-compliant `<urlset>` or auto-sharded `<sitemapindex>` XML files (`> 5,000` URLs). 🕸️ Live Rich TUI dashboard, automatic `pacman`/`yay` dependency bootstrapper, zero SaaS, single Python script.**
 
 **A Declarative, Local-First Sitemap Engine for Technical SEOs, Webmasters, and Multi-Tenant Operators — Built with `httpx`, `BeautifulSoup4`, and `Rich`, Engineered to Evolve into a Complete Self-Hosted Sitemap & Indexation Suite.**
+
+`#seo` `#xml-sitemap` `#sitemap-generator` `#crawler` `#python` `#tui` `#arch-linux` `#httpx` `#technical-seo` `#webmaster-tools` `#endure` `#xml-sitemap-generator`
 
 [![Author](https://img.shields.io/badge/Author-ENDURE%20(%40iendure)-00e0af?style=for-the-badge)](https://github.com/iendure)
 [![Website](https://img.shields.io/badge/Garden-endure.digital-111317?style=for-the-badge)](https://endure.digital)
@@ -24,17 +28,13 @@
 [![Facebook](https://img.shields.io/badge/Facebook-endure.digital-1877F2?style=for-the-badge&logo=facebook)](https://www.facebook.com/endure.digital/)
 [![X](https://img.shields.io/badge/X-%40endure__digital-000000?style=for-the-badge&logo=x)](https://x.com/endure_digital)
 
-`#seo` `#xml-sitemap` `#sitemap-generator` `#crawler` `#python` `#tui` `#arch-linux` `#httpx` `#technical-seo` `#webmaster-tools` `#endure` `#xml-sitemap-generator`
-
 </div>
 
-<p align="center">
-  <a href="https://endure.digital" title="XML Sitemap Generator by ENDURE — Async Arch Linux TUI Sitemap Crawler">
-    <img src="https://raw.githubusercontent.com/iendure/xml-sitemap-generator/refs/heads/main/og-image.jpg" alt="XML Sitemap Generator by ENDURE — Async Arch Linux TUI Sitemap Crawler" width="100%" />
-  </a>
-</p>
+&nbsp;<br>
 
----
+<a href="https://endure.digital" title="ENDURE — Built to last">
+  <img src="https://raw.githubusercontent.com/iendure/iendure/refs/heads/main/logo.svg" alt="ENDURE — Built to last" title="ENDURE — Built to last" width="320" />
+</a>
 
 ## Executive Summary & Quick Commands
 
@@ -558,5 +558,3 @@ self-hosted · open-source · zero-saas · mit-license · endure · built-to-las
 ```
 
 </details>
-
-
