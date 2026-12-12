@@ -49,6 +49,12 @@ Generating an XML sitemap shouldn't require paying for a monthly SaaS crawler, h
 - Automatically outputs `<host>-sitemap.xml` for `<= 5,000` valid URLs, or shards into `<host>-sitemap-1.xml`, `<host>-sitemap-2.xml`, … plus a master `<host>-sitemap.xml` (`<sitemapindex>`) when valid URLs exceed `5,000`.
 - Validates runtime dependencies on startup and offers one-key Arch Linux installation via `sudo pacman` or `yay`.
 
+---
+
+![Screenshot](https://raw.githubusercontent.com/iendure/xml-sitemap-generator/refs/heads/main/og-image.jpg)
+
+---
+
 ### Quick Commands
 
 > Copy-paste commands to install official Arch Linux dependencies, clone the repository, and generate your first sitemap.
